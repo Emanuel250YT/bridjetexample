@@ -1,0 +1,21 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjk5OTk5LCJ0eXBlIjoidGVzdCIsImtleSI6IjB4dGVzdDEyMzQ1In0",
+    "payload": "eyJkb21haW4iOiJ0ZXN0LmV4YW1wbGUuY29tIn0",
+    "signature": "MHh0ZXN0c2lnbmF0dXJl"
+  },
+  "frame": {
+    "version": "next",
+    "imageUrl": "https://test.example.com/frames/image.png",
+    "button": {
+      "title": "Test Wallet",
+      "action": {
+        "type": "launch_frame",
+        "name": "Test Wallet Frame",
+        "url": "https://test.example.com/frames/wallet",
+        "splashImageUrl": "https://test.example.com/frames/splash.png",
+        "splashBackgroundColor": "#FF0000"
+      }
+    }
+  }
+}

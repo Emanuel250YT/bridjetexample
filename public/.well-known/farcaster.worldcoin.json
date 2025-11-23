@@ -1,0 +1,21 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjY3ODkwLCJ0eXBlIjoiY3VzdG9keSIsImtleSI6IjB4d29ybGRjb2luMTIzNDUifQ",
+    "payload": "eyJkb21haW4iOiJ3b3JsZGNvaW4uZXhhbXBsZS5jb20ifQ",
+    "signature": "MHh3b3JsZGNvaW5zaWduYXR1cmU"
+  },
+  "frame": {
+    "version": "next",
+    "imageUrl": "https://worldcoin.example.com/frames/image.png",
+    "button": {
+      "title": "World ID Wallet",
+      "action": {
+        "type": "launch_frame",
+        "name": "Worldcoin Wallet Frame",
+        "url": "https://worldcoin.example.com/frames/wallet",
+        "splashImageUrl": "https://worldcoin.example.com/frames/splash.png",
+        "splashBackgroundColor": "#000000"
+      }
+    }
+  }
+}

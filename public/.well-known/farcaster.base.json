@@ -1,0 +1,21 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjEyMzQ1LCJ0eXBlIjoiY3VzdG9keSIsImtleSI6IjB4YmFzZTEyMzQ1In0",
+    "payload": "eyJkb21haW4iOiJiYXNlLmV4YW1wbGUuY29tIn0",
+    "signature": "MHhiYXNlc2lnbmF0dXJl"
+  },
+  "frame": {
+    "version": "next",
+    "imageUrl": "https://base.example.com/frames/image.png",
+    "button": {
+      "title": "Base Wallet",
+      "action": {
+        "type": "launch_frame",
+        "name": "Base Wallet Frame",
+        "url": "https://base.example.com/frames/wallet",
+        "splashImageUrl": "https://base.example.com/frames/splash.png",
+        "splashBackgroundColor": "#0052FF"
+      }
+    }
+  }
+}

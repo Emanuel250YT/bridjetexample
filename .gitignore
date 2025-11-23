@@ -1,0 +1,6 @@
+.next
+.next/**
+
+/app/.well-known/**
+
+node_modules
